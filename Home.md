@@ -11,7 +11,7 @@
 5. Du beobachtest, welche Tricks andere Mieter anwenden, um sich bei der Oma einzuschleimen und kopierst diese
 * jeder Mieter hat bei der Oma eine Beliebtsheitsskala
 
-###Levelstruktur (hat noch Beispielcharakter)
+### Levelstruktur (hat noch Beispielcharakter)
 1. größere Ostereier zu Ostern
 2. schönere Wohnung (vom Souterrain ins 1. OG), indem man den Bewohner rausekelt
 3. schönere Wohnung (vom 1.OG ins 2. OG), indem man den Neffen der Oma rausekelt (oder um die Ecke bringt)
