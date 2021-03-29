@@ -1,5 +1,5 @@
-Was? Beliebtheit bei Oma steigern
-Wie? Oma muss sehen, dass man etwas fürs Haus tut
+## Was? Beliebtheit bei Oma steigern
+## Wie? Oma muss sehen, dass man etwas fürs Haus tut
 1. Variante: Müll aufheben
 2. Variante: Müll rausbringen -> Ergibt sich durch Platzmangel
 3. Variante: Müll bei anderen hinlegen, damit die schlechter dastehen
@@ -8,7 +8,8 @@ Oma findet es doof, wenn Mieter Müll vor die Tür stellen. (je mehr Müllsäcke
 
 Müll entsteht in den Wohnungen -> Tickt hoch und dann entsteht Müll vor der Tür
 
-Ideen zur Ergänzung:
+## Ideen zur Ergänzung:
 Andere Mitbewohner achten auch auf Müll -> Stellen auch Müll vor der eigenen Tür ab
 Mitbewohner tracken auch Karma -> Agieren dementsprechend
 Mitbewohner quatschen mit der Oma über dich
+Upgrades -> Mehr tragen können, schneller laufen, dauerhafter Beliebtheitsbonus, etc.
