@@ -7,6 +7,7 @@
 ## Game Development
 * [Red Blob Games Erklärungen zu Algorithmen in Spielen](https://www.redblobgames.com/)
 * [Game Programming Patterns](https://gameprogrammingpatterns.com/contents.html)
+* [Lostgarden Blog über Game Development](https://lostgarden.home.blog/)
 
 ## Game Art
 * [Farbpaletten für Pixelart](https://lospec.com/palette-list)

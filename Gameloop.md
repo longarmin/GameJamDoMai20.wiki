@@ -9,7 +9,10 @@ Oma findet es doof, wenn Mieter Müll vor die Tür stellen. (je mehr Müllsäcke
 Müll entsteht in den Wohnungen -> Tickt hoch und dann entsteht Müll vor der Tür
 
 ## Ideen zur Ergänzung:
-Andere Mitbewohner achten auch auf Müll -> Stellen auch Müll vor der eigenen Tür ab
-Mitbewohner tracken auch Karma -> Agieren dementsprechend
-Mitbewohner quatschen mit der Oma über dich
-Upgrades -> Mehr tragen können, schneller laufen, dauerhafter Beliebtheitsbonus, etc.
+* Andere Mitbewohner achten auch auf Müll -> Stellen auch Müll vor der eigenen Tür ab
+* Mitbewohner tracken auch Karma -> Agieren dementsprechend
+* Mitbewohner quatschen mit der Oma über dich
+* Upgrades -> Mehr tragen können, schneller laufen, dauerhafter Beliebtheitsbonus, etc.
+* Müll wird beim Tragen leerer (-> Bringt weniger Beliebtheit)
+* Spieler hat Ausdauer -> Müllschleppen und Sprinten verbraucht Ausdauer und Oma mag es nicht, wenn man rennt
+* Spieler kann trainieren -> Je häufiger er Müll schleppt, desto besser wird er
