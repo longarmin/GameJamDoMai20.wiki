@@ -16,3 +16,5 @@ Müll entsteht in den Wohnungen -> Tickt hoch und dann entsteht Müll vor der T�
 * Müll wird beim Tragen leerer (-> Bringt weniger Beliebtheit)
 * Spieler hat Ausdauer -> Müllschleppen und Sprinten verbraucht Ausdauer und Oma mag es nicht, wenn man rennt
 * Spieler kann trainieren -> Je häufiger er Müll schleppt, desto besser wird er
+* Bewohner verpetzen sich gegenseitig
+* ma hört super und rennt zu einem, wenn man auf der gleichen Etage Müll fallen lässt
