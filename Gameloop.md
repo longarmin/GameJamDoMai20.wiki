@@ -20,3 +20,4 @@ Müll entsteht in den Wohnungen -> Tickt hoch und dann entsteht Müll vor der T�
 * ma hört super und rennt zu einem, wenn man auf der gleichen Etage Müll fallen lässt
 * Fähigkeit zum leisen Ablegen
 * Müllbeutel reißt nach gewisser Zeit (Wahrscheinlichkeit erhöht sich)
+* Mülltrennung
