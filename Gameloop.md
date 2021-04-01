@@ -21,3 +21,7 @@ Müll entsteht in den Wohnungen -> Tickt hoch und dann entsteht Müll vor der T�
 * Fähigkeit zum leisen Ablegen
 * Müllbeutel reißt nach gewisser Zeit (Wahrscheinlichkeit erhöht sich)
 * Mülltrennung
+* Müllbeutel versperren den Weg
+* Müllhalde leert sich mit der Zeit
+* "Schatz, bring bitte den Müll weg."
+* Müll wird nur produziert, wenn Person auch in der Wohnung ist
