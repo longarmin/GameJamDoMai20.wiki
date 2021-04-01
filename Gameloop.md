@@ -18,3 +18,4 @@ Müll entsteht in den Wohnungen -> Tickt hoch und dann entsteht Müll vor der T�
 * Spieler kann trainieren -> Je häufiger er Müll schleppt, desto besser wird er
 * Bewohner verpetzen sich gegenseitig
 * ma hört super und rennt zu einem, wenn man auf der gleichen Etage Müll fallen lässt
+* Fähigkeit zum leisen Ablegen
