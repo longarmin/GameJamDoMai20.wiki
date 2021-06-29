@@ -4,4 +4,4 @@
 
 # Statechart NPC Drop  Trash
 
-![](https://github.com/longarmin/GameJamDoMai20/raw/master/statecharts/flowcharts/NPC_DropTrash.pdf)
+![](https://github.com/longarmin/GameJamDoMai20/raw/master/statecharts/flowcharts/NPC_DropTrash.png)
