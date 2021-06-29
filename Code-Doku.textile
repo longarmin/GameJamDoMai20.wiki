@@ -1,5 +1,3 @@
 # Klassendiagram Charaktere
 
-<pre>
 !https://github.com/longarmin/GameJamDoMai20/raw/master/statecharts/class%20diagrams/Classdiagram_characters.png(Classduagram Characters)!
-</pre>
